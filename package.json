@@ -1,6 +1,10 @@
 {
   "name": "armada-box64",
   "version": "0.2.6",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ken5998/armada-box64.git"
+  },
   "description": "Decky plugin for ArmadaOS: run existing x86_64 Proton builds under Box64 with per-game settings.",
   "type": "module",
   "scripts": {
